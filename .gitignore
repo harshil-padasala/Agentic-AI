@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated vector stores
+chroma_db/
+
+# Large local datasets (some files exceed GitHub's 100 MB limit)
+1-LangChain/data/
+
+# OS
+.DS_Store
+
+# VS Code
+.vscode
